@@ -1,0 +1,3 @@
+Welcome to the BloxFruitsScript wiki!
+ 
+ Download Any Roblox Executer, And Paste This Lua Script In your executer : loadstring(game:HttpGet("https://raw.githubusercontent.com/jihan-flip/BloxFruitsScript/main/main.lua"))() 👍 This script is only for Blox Fruits and only Player ESP And TP To fruits option, not like all other guis, but this is quick, like if a fruit spawn (or someone drop) it'll be instantly tp the player to fruit not like all the other hacks flying to fruit.
